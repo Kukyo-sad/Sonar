@@ -1,0 +1,23 @@
+{
+  "key.category.sonarblind.main": "Sonar Blind",
+  "key.sonarblind.big": "Большая волна сонара",
+  "key.sonarblind.small": "Малая волна сонара",
+  "key.sonarblind.toggle": "Вкл/выкл темноту",
+  "key.sonarblind.clear": "Забыть всё",
+  "key.sonarblind.hud": "Показать/скрыть подсказки",
+  "hud.sonarblind.line": "Сонар | смотрю на %s | точек: %s | %s | волна: %s",
+  "hud.sonarblind.mode.dark": "мир скрыт",
+  "hud.sonarblind.mode.normal": "мир виден",
+  "hud.sonarblind.ready": "готова",
+  "hud.sonarblind.dir.north": "С",
+  "hud.sonarblind.dir.south": "Ю",
+  "hud.sonarblind.dir.east": "В",
+  "hud.sonarblind.dir.west": "З",
+  "hud.sonarblind.dir.up": "вверх",
+  "hud.sonarblind.dir.down": "вниз",
+  "hud.sonarblind.legend.player": "игрок",
+  "hud.sonarblind.legend.hostile": "враг",
+  "hud.sonarblind.legend.creature": "существо",
+  "hud.sonarblind.legend.ore": "руда",
+  "hud.sonarblind.legend.item": "предмет"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sonarblind",
+  "version": "${version}",
+  "name": "Sonar Blind",
+  "description": "Client-side sonar for playing a blind character. Sound waves and your own pulses outline blocks and creatures. Nothing is needed on the server.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sonarblind.SonarBlindClient"]
+  },
+  "mixins": [
+    { "config": "sonarblind.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key.category.sonarblind.main": "Sonar Blind",
+  "key.sonarblind.big": "Big sonar wave",
+  "key.sonarblind.small": "Small sonar wave",
+  "key.sonarblind.toggle": "Toggle darkness",
+  "key.sonarblind.clear": "Forget everything",
+  "key.sonarblind.hud": "Show/hide hints",
+  "hud.sonarblind.line": "Sonar | facing %s | points: %s | %s | wave: %s",
+  "hud.sonarblind.mode.dark": "world hidden",
+  "hud.sonarblind.mode.normal": "world visible",
+  "hud.sonarblind.ready": "ready",
+  "hud.sonarblind.dir.north": "N",
+  "hud.sonarblind.dir.south": "S",
+  "hud.sonarblind.dir.east": "E",
+  "hud.sonarblind.dir.west": "W",
+  "hud.sonarblind.dir.up": "up",
+  "hud.sonarblind.dir.down": "down",
+  "hud.sonarblind.legend.player": "player",
+  "hud.sonarblind.legend.hostile": "hostile",
+  "hud.sonarblind.legend.creature": "creature",
+  "hud.sonarblind.legend.ore": "ore",
+  "hud.sonarblind.legend.item": "item"
+}
